@@ -31,9 +31,7 @@ body {
     min-height: 100vh;
 }
 
-/* =========================
-   SIDEBAR
-========================= */
+/* SIDEBAR */
 
 .sidebar {
     width: 228px;
@@ -91,9 +89,9 @@ body {
     margin-bottom: 30px;
 }
 
-/* =========================
+/*
    MAIN MENU
-========================= */
+ */
 
 .menu {
     display: flex;
@@ -142,9 +140,9 @@ body {
     background: var(--burgundy);
 }
 
-/* =========================
+/* 
    BOTTOM MENU
-========================= */
+ */
 
 .bottom-menu {
     display: flex;
@@ -196,18 +194,18 @@ body {
     background: var(--burgundy);
 }
 
-/* =========================
+/* 
    MAIN CONTENT
-========================= */
+*/
 
 .main {
     flex: 1;
     min-width: 0;
 }
 
-/* =========================
+/* 
    RESPONSIVE
-========================= */
+ */
 
 @media (max-width: 750px) {
 
