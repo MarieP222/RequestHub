@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Pending Registration</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/users&staff1.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html" class="active">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <main class="main">
+
+            <div class="header">
+                <div>
+                    <h2>Users & Staff</h2>
+                    <p>Manage users and staff registrations</p>
+                </div>
+            </div>
+
+
+            <!-- TABS -->
+
+            <div class="tabs">
+
+                <button class="active">
+                    Pending Registration
+                </button>
+
+                <button onclick="window.location.href='users&staffreg1.html'">
+                    Workers
+                </button>
+
+                <button onclick="window.location.href='users&staffreg2.html'">
+                    Users
+                </button>
+
+            </div>
+
+
+            <!-- TABLE -->
+
+            <div class="table-container">
+
+                <div class="table-header">
+                    <h3>Pending Registration</h3>
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="pendingTable">
+
+                        <tr>
+                            <td>#001</td>
+                            <td>Aram Sargsyan</td>
+                            <td>aram@gmail.com</td>
+                            <td>
+                                <span class="role customer">User</span>
+                            </td>
+                            <td>+374 91 111111</td>
+                            <td>
+                                <div class="actions">
+                                    <button class="view-btn">View</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#002</td>
+                            <td>Mariam Gasparyan</td>
+                            <td>mariam@gmail.com</td>
+                            <td>
+                                <span class="role worker">Worker</span>
+                            </td>
+                            <td>+374 91 222222</td>
+                            <td>
+                                <div class="actions">
+                                    <button class="view-btn">View</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#003</td>
+                            <td>Anna Harutyunyan</td>
+                            <td>anna@gmail.com</td>
+                            <td>
+                                <span class="role customer">User</span>
+                            </td>
+                            <td>+374 91 333333</td>
+                            <td>
+                                <div class="actions">
+                                    <button class="view-btn">View</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#004</td>
+                            <td>David Petrosyan</td>
+                            <td>david@gmail.com</td>
+                            <td>
+                                <span class="role worker">Worker</span>
+                            </td>
+                            <td>+374 91 444444</td>
+                            <td>
+                                <div class="actions">
+                                    <button class="view-btn">View</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </main>
+
+
+        <!-- APPLICATION DETAILS MODAL -->
+
+        <div class="modal" id="detailsModal">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <div>
+                        <h2>Application Details</h2>
+                        <p>Review registration information</p>
+                    </div>
+
+                    <button class="close-modal" id="closeModal">
+                        &times;
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <div class="detail-section">
+
+                        <h3>Personal Information</h3>
+
+                        <div class="detail-grid">
+
+                            <div>
+                                <label>Full Name</label>
+                                <p id="detailName"></p>
+                            </div>
+
+                            <div>
+                                <label>Email Address</label>
+                                <p id="detailEmail"></p>
+                            </div>
+
+                            <div>
+                                <label>Phone Number</label>
+                                <p id="detailPhone"></p>
+                            </div>
+
+                            <div>
+                                <label>Role</label>
+                                <p id="detailRole"></p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- WORKER INFORMATION -->
+
+                    <div class="detail-section" id="workerDetails">
+
+                        <h3>Professional Information</h3>
+
+                        <div class="detail-grid">
+
+                            <div>
+                                <label>Department</label>
+                                <p id="detailDepartment"></p>
+                            </div>
+
+                            <div>
+                                <label>Desired Position</label>
+                                <p id="detailPosition"></p>
+                            </div>
+
+                            <div>
+                                <label>Work Experience</label>
+                                <p id="detailExperience"></p>
+                            </div>
+
+                        </div>
+
+                        <div class="message-box">
+
+                            <label>Application Message</label>
+                            <p id="detailMessage"></p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACTIONS -->
+
+                    <div class="modal-actions">
+
+                        <button class="accept" id="acceptApplication">
+                            Accept
+                        </button>
+
+                        <button class="reject" id="rejectApplication">
+                            Reject
+                        </button>
+
+                        <button class="cancel-btn" id="closeModalBottom">
+                            Close
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="../js/rending-registration.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

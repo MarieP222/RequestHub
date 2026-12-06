@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Edit Profile</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/edit-profil.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html" class="active">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <!-- HEADER -->
+
+            <div class="page-header">
+
+                <div class="header-text">
+                    <h1>Edit Profile</h1>
+                    <p>Update your personal information</p>
+                </div>
+
+                <div class="profile-summary">
+
+                    <div class="profile-avatar" id="editAvatar">
+                        AD
+                    </div>
+
+                    <div>
+                        <h3 id="editAdminName">Admin</h3>
+                        <p>Administrator</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EDIT PROFILE FORM -->
+
+            <div class="card">
+
+                <h2>Personal Information</h2>
+
+                <div class="card-line"></div>
+
+                <form id="profileForm">
+
+                    <div class="form-grid">
+
+                        <!-- FULL NAME -->
+
+                        <div class="form-group">
+
+                            <label for="full-name">
+                                Full Name
+                            </label>
+
+                            <div class="input-box">
+
+                                <span>
+                                    <i data-lucide="user-round"></i>
+                                </span>
+
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    placeholder="Enter your full name"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHONE NUMBER -->
+
+                        <div class="form-group">
+
+                            <label for="phone">
+                                Phone Number
+                            </label>
+
+                            <div class="input-box">
+
+                                <span>
+                                    <i data-lucide="phone"></i>
+                                </span>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    placeholder="Enter your phone number"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- EMAIL ADDRESS -->
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <div class="input-box">
+
+                                <span>
+                                    <i data-lucide="mail"></i>
+                                </span>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-line bottom-line"></div>
+
+
+                    <!-- ACTION BUTTONS -->
+
+                    <div class="form-actions">
+
+                        <a href="profile.html" class="btn-cancel">
+                            Cancel
+                        </a>
+
+                        <button type="submit" class="btn-save">
+                            Save Changes
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SCRIPTS -->
+
+    <!-- SCRIPTS -->
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script src="../js/profile.js"></script>
+<script src="../js/edit-profile.js"></script>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

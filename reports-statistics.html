@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Reports &amp; Statistics</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/reports-statistics.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html" class="active">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main">
+
+            <header class="page-header">
+
+                <div class="header-titles">
+                    <h1>Reports &amp; Statistics</h1>
+                    <p>View system staff</p>
+                </div>
+
+                <div class="period-selector">
+                    <select class="period-select" aria-label="Time period">
+                        <option value="6m" selected>Last 6 Months</option>
+                        <option value="3m">Last 3 Months</option>
+                        <option value="1y">Last 12 Months</option>
+                    </select>
+                </div>
+
+            </header>
+
+            <!-- Reports Overview -->
+
+            <section class="card overview-card">
+
+                <div class="overview-header">
+
+                    <h2>Reports Overview</h2>
+
+                    <div class="legend">
+
+                        <span class="legend-item">
+                            <span class="legend-dot total-dot"></span>
+                            Total
+                        </span>
+
+                        <span class="legend-item">
+                            <span class="legend-dot resolved-dot"></span>
+                            Resolved
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="chart-wrapper">
+
+                    <div class="y-axis">
+                        <span>100</span>
+                        <span>50</span>
+                        <span>0</span>
+                    </div>
+
+                    <div class="chart-area">
+
+                        <div class="grid-lines">
+                            <div class="grid-line"></div>
+                            <div class="grid-line"></div>
+                            <div class="grid-line"></div>
+                        </div>
+
+                        <svg
+                            class="line-chart"
+                            viewBox="0 0 600 180"
+                            preserveAspectRatio="none"
+                            aria-label="Reports Overview Chart"
+                        >
+
+                            <!-- Total line -->
+
+                            <polyline
+                                fill="none"
+                                stroke="#6f263d"
+                                stroke-width="1.5"
+                                points="20,122 124,81 228,72 332,52 436,97 540,25"
+                            />
+
+                            <!-- Resolved line -->
+
+                            <polyline
+                                fill="none"
+                                stroke="#b4c4e4"
+                                stroke-width="1.5"
+                                points="20,144 124,106 228,97 332,77 436,119 540,47"
+                            />
+
+                            <!-- Total points -->
+
+                            <circle cx="20" cy="122" r="4" fill="#6f263d" />
+                            <circle cx="124" cy="81" r="4" fill="#6f263d" />
+                            <circle cx="228" cy="72" r="4" fill="#6f263d" />
+                            <circle cx="332" cy="52" r="4" fill="#6f263d" />
+                            <circle cx="436" cy="97" r="4" fill="#6f263d" />
+                            <circle cx="540" cy="25" r="4" fill="#6f263d" />
+
+                            <!-- Resolved points -->
+
+                            <circle cx="20" cy="144" r="4" fill="#b4c4e4" />
+                            <circle cx="124" cy="106" r="4" fill="#b4c4e4" />
+                            <circle cx="228" cy="97" r="4" fill="#b4c4e4" />
+                            <circle cx="332" cy="77" r="4" fill="#b4c4e4" />
+                            <circle cx="436" cy="119" r="4" fill="#b4c4e4" />
+                            <circle cx="540" cy="47" r="4" fill="#b4c4e4" />
+
+                        </svg>
+
+                        <div class="x-axis">
+                            <span>May</span>
+                            <span>Jun</span>
+                            <span>Jul</span>
+                            <span>Aug</span>
+                            <span>Sep</span>
+                            <span>Oct</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Workers Performance -->
+
+            <section class="card performance-card">
+
+                <h2>Workers Performance</h2>
+
+                <div class="performance-list">
+
+                    <div class="worker-row">
+                        <span class="worker-name">Aram Vardanyan</span>
+
+                        <div class="progress-track">
+                            <div class="progress-fill bar-aram" style="width: 96%;"></div>
+                        </div>
+
+                        <span class="worker-percent">96%</span>
+                    </div>
+
+                    <div class="worker-row">
+                        <span class="worker-name">Armine Kirakosyan</span>
+
+                        <div class="progress-track">
+                            <div class="progress-fill bar-armine" style="width: 85%;"></div>
+                        </div>
+
+                        <span class="worker-percent">85%</span>
+                    </div>
+
+                    <div class="worker-row">
+                        <span class="worker-name">Sevak Abgaryan</span>
+
+                        <div class="progress-track">
+                            <div class="progress-fill bar-sevak" style="width: 70%;"></div>
+                        </div>
+
+                        <span class="worker-percent">70%</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

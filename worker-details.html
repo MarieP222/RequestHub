@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Details</title>
+    <link rel="stylesheet" href="../css/worker-details.css">
+</head>
+
+<body>
+
+    <div class="model-overlay">
+
+        <div class="worker-detail">
+
+            <div class="worker-header">
+
+                <div class="avatar" id="workerAvatar">A</div>
+
+                <div class="worker-info">
+                    <h2 id="workerName">Armen Petrosyan</h2>
+                    <span class="role">Worker</span>
+                </div>
+
+                <button class="edit-scope">Edit scope</button>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="details">
+
+                <div class="detail-row">
+                    <span>ID:</span>
+                    <strong id="workerID">#001</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Phone Number:</span>
+                    <strong id="workerPhone">+37400000000</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Department:</span>
+                    <strong id="workerDepartment">IT</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Rating:</span>
+                    <strong>4.9</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Requests:</span>
+                    <strong>42</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Scope:</span>
+                    <strong>Student . Academic, Military</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Rouge stage:</span>
+                    <strong>Verify documents</strong>
+                </div>
+
+            </div>
+
+            <button class="close-btn" onclick="closeModal()">Close</button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+      
+// GET WORKER DATA
+
+const worker = JSON.parse(localStorage.getItem("selectedWorker"));
+
+
+// DISPLAY WORKER INFORMATION
+
+if (worker) {
+
+    document.getElementById("workerName").textContent = worker.name;
+
+    document.getElementById("workerAvatar").textContent =
+        worker.name.charAt(0);
+
+    document.getElementById("workerID").textContent = worker.id;
+
+    document.getElementById("workerPhone").textContent = worker.phone;
+
+    document.getElementById("workerDepartment").textContent =
+        worker.category;
+
+} else {
+
+    alert("Worker not found!");
+
+}
+
+
+// CLOSE PAGE
+
+function closeModal() {
+    window.location.href = "users&staffreg1.html";
+}
+
+
+// EDIT SCOPE
+
+document.querySelector(".edit-scope").addEventListener("click", function() {
+    alert("Edit scope clicked");
+});
+
+
+    </script>
+
+</body>
+
+</html>

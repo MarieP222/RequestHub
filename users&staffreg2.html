@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Users</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/users&staff3.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+               <div class="logo-icon">✓</div>
+
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html" class="active">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <div class="header">
+                <div>
+                    <h2>Users & Staff</h2>
+                    <p>Management of registered users and workers</p>
+                </div>
+
+                <button class="add-customer" id="addCustomer">
+                    + Add New User
+                </button>
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs">
+
+                <button onclick="window.location.href='users&staffreg.html'">
+                    Pending Registration
+                </button>
+
+                <button onclick="window.location.href='users&staffreg1.html'">
+                    Workers
+                </button>
+
+                <button class="active">Users</button>
+
+            </div>
+
+            <!-- Search -->
+            <div class="table-container">
+
+                <div class="table-header">
+                    <h3>Users</h3>
+
+                    <input
+                        type="text"
+                        id="searchCustomer"
+                        placeholder="Search users..."
+                    >
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Organization</th>
+                            <th>Contact Person</th>
+                            <th>Phone</th>
+                            <th>Requests</th>
+                            <th>Registration Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#001</td>
+                            <td>Picsart Academy</td>
+                            <td>Aram Sargsyan</td>
+                            <td>+374 91 111111</td>
+                            <td>12</td>
+                            <td>01.12.2026</td>
+                            <td>
+                                <button class="details">View Details</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#002</td>
+                            <td>IT Academy</td>
+                            <td>Mariam Gasparyan</td>
+                            <td>+374 91 222222</td>
+                            <td>8</td>
+                            <td>03.12.2026</td>
+                            <td>
+                                <button class="details">View Details</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#003</td>
+                            <td>Design School</td>
+                            <td>Anna Harutyunyan</td>
+                            <td>+374 91 333333</td>
+                            <td>5</td>
+                            <td>04.12.2026</td>
+                            <td>
+                                <button class="details">View Details</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#004</td>
+                            <td>Tech Center</td>
+                            <td>David Petrosyan</td>
+                            <td>+374 91 444444</td>
+                            <td>3</td>
+                            <td>05.12.2026</td>
+                            <td>
+                                <button class="details">View Details</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Add User Modal -->
+    <div class="modal-overlay" id="customerModal">
+
+        <div class="modal">
+
+            <div class="modal-header">
+                <h3 id="modalTitle">Add New User</h3>
+                <button type="button" id="cancelCustomer">×</button>
+            </div>
+
+            <div class="modal-body">
+
+                <label for="customerOrganization">Organization</label>
+                <input
+                    type="text"
+                    id="customerOrganization"
+                    placeholder="Enter organization name"
+                >
+
+                <label for="customerContact">Contact Person</label>
+                <input
+                    type="text"
+                    id="customerContact"
+                    placeholder="Enter contact person"
+                >
+
+                <label for="customerPhone">Phone</label>
+                <input
+                    type="text"
+                    id="customerPhone"
+                    placeholder="Enter phone number"
+                >
+
+            </div>
+
+            <div class="modal-buttons">
+                <button type="button" id="saveCustomer">Save</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../js/customers.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

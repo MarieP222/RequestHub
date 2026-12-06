@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Team Chat</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/newintreq.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- MAIN SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">✓</div>
+
+            <div class="logo-text">
+                <h2>RequestHub</h2>
+                <p>Admin Portal</p>
+            </div>
+        </div>
+
+        <div class="line"></div>
+
+        <nav class="menu">
+
+            <a href="dashboard.html">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="request.html">
+                <i data-lucide="clipboard-list"></i>
+                <span>All Requests</span>
+            </a>
+
+            <a href="users&staffreg.html">
+                <i data-lucide="users"></i>
+                <span>Users &amp; Staff</span>
+            </a>
+
+            <a href="priority.html">
+                <i data-lucide="settings"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="reports-statistics.html">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Reports &amp; Statistics</span>
+            </a>
+
+            <a href="newintreq.html" class="active">
+                <i data-lucide="messages-square"></i>
+                <span>Team Chat</span>
+            </a>
+
+        </nav>
+
+        <div class="bottom-menu">
+
+            <a href="profile.html">
+                <i data-lucide="user-round"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="login.html">
+                <i data-lucide="log-out"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main">
+
+        <header class="chat-header">
+            <h2>Team chat</h2>
+            <p>Internal chat between Admin and Workers</p>
+        </header>
+
+
+        <div class="chat-layout">
+
+            <!-- CHAT SIDEBAR -->
+
+            <aside class="chat-sidebar">
+
+                <div class="sidebar-group">
+
+                    <h3>CHANNELS</h3>
+
+                    <ul class="nav-list">
+
+                        <li><a href="#" class="channel-link"># general</a></li>
+                        <li><a href="#" class="channel-link active"># it-support</a></li>
+                        <li><a href="#" class="channel-link"># finance</a></li>
+                        <li><a href="#" class="channel-link"># HR</a></li>
+                        <li><a href="#" class="channel-link"># administrative</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="sidebar-group">
+
+                    <h3>Team</h3>
+
+                    <ul class="nav-list">
+
+                        <li><a href="#" class="team-link">📡 Worker</a></li>
+                        <li><a href="#" class="team-link">📡 Sarah Johnson</a></li>
+                        <li><a href="#" class="team-link">📡 Mika Yeghiazaryan</a></li>
+                        <li><a href="#" class="team-link">📡 Lilit Sargsyan</a></li>
+                        <li><a href="#" class="team-link">☍ Kevin Bruce</a></li>
+                        <li><a href="#" class="team-link">☍ David Rice</a></li>
+
+                    </ul>
+
+                </div>
+
+            </aside>
+
+
+            <!-- CHAT ROOM -->
+
+            <section class="chat-room">
+
+                <div class="room-header">
+                    <h3 id="channelTitle"># it-support</h3>
+                    <p id="channelMembers">6 members · 4 online</p>
+                </div>
+
+
+                <!-- MESSAGES -->
+
+                <div class="messages-area" id="messagesArea">
+
+                    <div class="message-item">
+
+                        <div class="avatar">SJ</div>
+
+                        <div class="message-content">
+
+                            <div class="message-meta">
+                                <span class="sender-name">Sarah Johnson</span>
+                                <span class="message-time">12:10</span>
+                            </div>
+
+                            <p class="message-text">
+                                Can someone take this one? It is
+                                <span class="urgent-link">urgent</span>.
+                            </p>
+
+                            <div class="attached-request-card">
+
+                                <div class="request-card-title">
+                                    #014 Server access denied
+                                </div>
+
+                                <div class="request-card-subtitle">
+                                    Account issues
+                                </div>
+
+                                <a href="request.html" class="open-request-btn">
+                                    Open Request
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="message-item">
+
+                        <div class="avatar">MY</div>
+
+                        <div class="message-content">
+
+                            <div class="message-meta">
+                                <span class="sender-name">Mika Yeghiazaryan</span>
+                                <span class="message-time">12:13</span>
+                            </div>
+
+                            <p class="message-text">
+                                I will take it, assigning to myself.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE COMPOSER -->
+
+                <div class="chat-composer-wrapper">
+
+                    <div class="chat-actions">
+
+                        <a href="#attachRequestModal" class="action-chip">
+                            📎 Attach Existing Request
+                        </a>
+
+                        <a href="#internalRequestModal" class="action-chip">
+                            + New Internal Request
+                        </a>
+
+                    </div>
+
+
+                    <form class="message-bar" id="messageForm">
+
+                        <input
+                            type="text"
+                            class="message-input"
+                            id="messageInput"
+                            placeholder="Message #it-support ..."
+                            autocomplete="off"
+                        >
+
+                        <button type="submit" class="send-btn">
+                            Send
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<!-- ATTACH EXISTING REQUEST MODAL -->
+
+<div class="modal-overlay" id="attachRequestModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+            <h2 class="underlined-title">Attach Existing Request</h2>
+        </div>
+
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                class="search-input"
+                id="requestSearch"
+                placeholder="Search by ID or title..."
+            >
+
+        </div>
+
+
+        <div class="request-list" id="requestList">
+
+            <button type="button" class="request-row">
+                <span class="req-id">#001</span>
+                <span class="req-title">Laptop request</span>
+                <span class="req-dot">·</span>
+                <span class="req-priority">High</span>
+            </button>
+
+            <button type="button" class="request-row">
+                <span class="req-id">#002</span>
+                <span class="req-title">Internal tools access</span>
+                <span class="req-dot">·</span>
+                <span class="req-priority">High</span>
+            </button>
+
+            <button type="button" class="request-row">
+                <span class="req-id">#003</span>
+                <span class="req-title">Software installation</span>
+                <span class="req-dot">·</span>
+                <span class="req-priority">Medium</span>
+            </button>
+
+            <button type="button" class="request-row">
+                <span class="req-id">#004</span>
+                <span class="req-title">Equipment replacement</span>
+                <span class="req-dot">·</span>
+                <span class="req-priority">Medium</span>
+            </button>
+
+        </div>
+
+
+        <div class="modal-footer">
+            <a href="#" class="btn-cancel">Cancel</a>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- NEW INTERNAL REQUEST MODAL -->
+
+<div class="modal-overlay" id="internalRequestModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+            <h2>New Internal Request</h2>
+        </div>
+
+
+        <form id="internalRequestForm">
+
+            <div class="form-group">
+
+                <label for="reqTitle">Title</label>
+
+                <input
+                    type="text"
+                    id="reqTitle"
+                    placeholder="e.g. Need access for new employee"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="reqPriority">Priority</label>
+
+                <select id="reqPriority">
+
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="reqDescription">Description</label>
+
+                <textarea
+                    id="reqDescription"
+                    rows="4"
+                    placeholder="Describe the request..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <div class="modal-footer">
+
+                <a href="#" class="btn-cancel">Cancel</a>
+
+                <button type="submit" class="btn-save">
+                    Create &amp; Send
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+<script src="../js/team-chat.js"></script>
+
+</body>
+</html>

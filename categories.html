@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Categories</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/categories.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html" class="active">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <div class="header">
+                <h2>Settings</h2>
+                <p>Manage request categories</p>
+            </div>
+
+
+            <!-- TABS -->
+
+            <div class="tabs">
+
+                <a href="priority.html">Priority</a>
+
+                <a href="categories.html" class="active">
+                    Categories
+                </a>
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+
+            <div class="categories-container">
+
+                <div class="categories-grid" id="categoriesGrid">
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="monitor"></i>
+                        </div>
+                        <h3>IT</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="building-2"></i>
+                        </div>
+                        <h3>Administrative &amp; Facilities</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <h3>HR</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="wallet"></i>
+                        </div>
+                        <h3>Finance</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="ellipsis"></i>
+                        </div>
+                        <h3>Other</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADD CATEGORY BUTTON -->
+
+            <div class="add-container">
+
+                <button class="add-button" id="addCategory">
+                    <i data-lucide="plus"></i>
+                    Add Category
+                </button>
+
+            </div>
+
+
+            <!-- ADD CATEGORY MODAL -->
+
+            <div class="modal-overlay" id="categoryModal">
+
+                <div class="modal">
+
+                    <div class="modal-header">
+
+                        <h3>Add New Category</h3>
+
+                        <button class="close-button" id="closeModal">
+                            &times;
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <label for="categoryName">
+                            Category Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="categoryName"
+                            placeholder="Enter category name"
+                        >
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button class="cancel-button" id="cancelCategory">
+                            Cancel
+                        </button>
+
+                        <button class="save-button" id="saveCategory">
+                            Save
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <script src="../js/categories.js"></script>
+
+</body>
+</html>

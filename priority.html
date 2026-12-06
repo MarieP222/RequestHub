@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Priority</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/priority.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html" class="active">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <div class="header">
+                <h2>Settings</h2>
+                <p>Manage system settings and request priorities</p>
+            </div>
+
+
+            <!-- TABS -->
+
+            <div class="tabs">
+
+                <a href="priority.html" class="active">
+                    Priority
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+            </div>
+
+
+            <!-- PRIORITY CONTAINER -->
+
+            <div class="priority-container">
+
+                <div class="priority-grid">
+
+                    <!-- HIGH -->
+
+                    <div class="priority-card">
+
+                        <div class="priority-icon high">
+                            <i data-lucide="chevrons-up"></i>
+                        </div>
+
+                        <h3>High</h3>
+
+                        <p>
+                            Urgent requests that need immediate attention
+                        </p>
+
+                    </div>
+
+
+                    <!-- MEDIUM -->
+
+                    <div class="priority-card">
+
+                        <div class="priority-icon medium">
+                            <i data-lucide="equal"></i>
+                        </div>
+
+                        <h3>Medium</h3>
+
+                        <p>
+                            Requests that should be handled soon
+                        </p>
+
+                    </div>
+
+
+                    <!-- LOW -->
+
+                    <div class="priority-card">
+
+                        <div class="priority-icon low">
+                            <i data-lucide="chevrons-down"></i>
+                        </div>
+
+                        <h3>Low</h3>
+
+                        <p>
+                            Requests that can be handled later
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- LUCIDE ICONS -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

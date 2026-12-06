@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Dashboard</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/dashboard1.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">✓</div>
+            <div class="logo-text">
+                <h2>RequestHub</h2>
+                <p>Admin Portal</p>
+            </div>
+
+        </div>
+
+        <div class="line"></div>
+
+        <nav class="menu">
+
+            <a href="dashboard.html" class="active">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="request.html">
+                <i data-lucide="clipboard-list"></i>
+                <span>All Requests</span>
+            </a>
+
+            <a href="users&staffreg.html">
+                <i data-lucide="users"></i>
+                <span>Users &amp; Staff</span>
+            </a>
+
+            <a href="priority.html">
+                <i data-lucide="settings"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="reports-statistics.html">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Reports &amp; Statistics</span>
+            </a>
+
+            <a href="newintreq.html">
+                <i data-lucide="messages-square"></i>
+                <span>Team Chat</span>
+            </a>
+
+        </nav>
+
+        <div class="bottom-menu">
+
+            <a href="profile.html">
+                <i data-lucide="user-round"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="login.html">
+                <i data-lucide="log-out"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <div class="header">
+            <h2>Admin Dashboard</h2>
+            <p>Overview of support requests and system activity</p>
+        </div>
+
+
+        <!-- Statistics -->
+        <div class="statistics">
+
+            <div class="stat-card">
+                <h4>Team Avg. Response</h4>
+                <h2>41 min</h2>
+            </div>
+
+            <div class="stat-card">
+                <h4>Team Avg. Resolution</h4>
+                <h2>5 h 10 min</h2>
+            </div>
+
+            <div class="stat-card">
+                <h4>Overall Rating</h4>
+                <h2>4.7 / 5</h2>
+            </div>
+
+            <div class="stat-card">
+                <h4>Resolved</h4>
+                <h2>298</h2>
+            </div>
+
+            <div class="stat-card">
+                <h4>Pending Registration</h4>
+                <h2>3</h2>
+            </div>
+
+        </div>
+
+
+        <!-- Charts -->
+        <div class="charts">
+
+            <!-- Requests by Category -->
+            <div class="chart-container">
+
+                <h3>Requests by Category</h3>
+
+                <div class="category-chart">
+
+                    <div class="donut-chart">
+
+                        <div class="donut-center">
+                            <h3>42</h3>
+                            <p>Total</p>
+                        </div>
+
+                    </div>
+
+                    <div class="chart-legend">
+
+                        <div>
+                            <span>Academic Process</span>
+                            <strong>16</strong>
+                        </div>
+
+                        <div>
+                            <span>Student Status</span>
+                            <strong>9</strong>
+                        </div>
+
+                        <div>
+                            <span>Leaves &amp; Absences</span>
+                            <strong>7</strong>
+                        </div>
+
+                        <div>
+                            <span>Certificates</span>
+                            <strong>5</strong>
+                        </div>
+
+                        <div>
+                            <span>Other</span>
+                            <strong>5</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Requests by Priority -->
+            <div class="chart-container">
+
+                <h3>Requests by Priority</h3>
+
+                <div class="priority-chart">
+
+                    <div class="chart-bars">
+
+                        <div class="bar-item">
+                            <span>15</span>
+                            <div class="bar high"></div>
+                            <p>High</p>
+                        </div>
+
+                        <div class="bar-item">
+                            <span>14</span>
+                            <div class="bar medium"></div>
+                            <p>Medium</p>
+                        </div>
+
+                        <div class="bar-item">
+                            <span>8</span>
+                            <div class="bar low"></div>
+                            <p>Low</p>
+                        </div>
+
+                        <div class="bar-item">
+                            <span>5</span>
+                            <div class="bar urgent"></div>
+                            <p>Urgent</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Recent Requests -->
+        <div class="recent-requests">
+
+            <h3>Recent Requests</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Created by</th>
+                            <th>Created At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#001</td>
+                            <td>Individual schedule</td>
+                            <td>Academic</td>
+                            <td class="priority">High</td>
+                            <td>
+                                <span class="status in-progress">
+                                    In Progress
+                                </span>
+                            </td>
+                            <td>Anna Sargsyan</td>
+                            <td>Apr 12, 2025 10:24</td>
+                            <td>
+                                <button class="view-button"
+                                        data-id="001"
+                                        onclick="window.location.href='request-details.html?id=001'">
+                                    View
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#002</td>
+                            <td>Annual leave request</td>
+                            <td>Leaves</td>
+                            <td class="priority">Medium</td>
+                            <td>
+                                <span class="status new">
+                                    New
+                                </span>
+                            </td>
+                            <td>Lilit Hakobyan</td>
+                            <td>Apr 12, 2025 09:15</td>
+                            <td>
+                                <button class="view-button"
+                                        data-id="002"
+                                        onclick="window.location.href='request-details.html?id=002'">
+                                    View
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#003</td>
+                            <td>Duplicate gradebook</td>
+                            <td>Academic</td>
+                            <td class="priority">Low</td>
+                            <td>
+                                <span class="status resolved">
+                                    Resolved
+                                </span>
+                            </td>
+                            <td>Hayk Sargsyan</td>
+                            <td>Apr 11, 2025 12:15</td>
+                            <td>
+                                <button class="view-button"
+                                        data-id="003"
+                                        onclick="window.location.href='request-details.html?id=003'">
+                                    View
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div id="requestInfo"></div>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="../js/main.js"></script>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

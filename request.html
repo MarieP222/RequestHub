@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - All Requests</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/request.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <div class="logo-icon">✓</div>
+
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html" class="active">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main">
+
+            <div class="header">
+
+                <h2>All Requests</h2>
+
+                <p>View and manage all your support requests</p>
+
+            </div>
+
+
+            <!-- Filters -->
+
+            <div class="filters">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Search by title, category or ID ...">
+
+                <select id="statusFilter">
+                    <option value="">All Statuses</option>
+                    <option value="New">New</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+
+                <select id="priorityFilter">
+                    <option value="">All Priorities</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="IT">IT</option>
+                    <option value="Administrative">Administrative</option>
+                    <option value="Finance">Finance</option>
+                    <option value="HR">HR</option>
+                </select>
+
+            </div>
+
+
+            <!-- Table -->
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Created At</th>
+                            <th>Assigned Worker</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="requestsTable">
+
+                        <tr>
+                            <td>#001</td>
+                            <td><a href="request-details.html?id=001">Computer Problem</a></td>
+                            <td>IT</td>
+                            <td>High</td>
+                            <td><span class="status progress">In Progress</span></td>
+                            <td>Apr 12, 2025 10:24</td>
+                            <td>Aram Petrosyan</td>
+                            <td>
+                                <a href="request-details.html?id=001" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#002</td>
+                            <td><a href="request-details.html?id=002">Room reservation</a></td>
+                            <td>Administrative</td>
+                            <td>Medium</td>
+                            <td><span class="status new">New</span></td>
+                            <td>Apr 12, 2025 09:15</td>
+                            <td>Not assigned</td>
+                            <td>
+                                <a href="request-details.html?id=002" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#003</td>
+                            <td><a href="request-details.html?id=003">Room Booking</a></td>
+                            <td>Administrative</td>
+                            <td>Low</td>
+                            <td><span class="status resolved">Resolved</span></td>
+                            <td>Apr 11, 2025 12:15</td>
+                            <td>Lilit Hakobyan</td>
+                            <td>
+                                <a href="request-details.html?id=003" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#004</td>
+                            <td><a href="request-details.html?id=004">Software Installation</a></td>
+                            <td>IT</td>
+                            <td>Medium</td>
+                            <td><span class="status progress">In Progress</span></td>
+                            <td>Apr 10, 2025 14:10</td>
+                            <td>Aram Petrosyan</td>
+                            <td>
+                                <a href="request-details.html?id=004" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#005</td>
+                            <td><a href="request-details.html?id=005">Account access</a></td>
+                            <td>Finance</td>
+                            <td>High</td>
+                            <td><span class="status new">New</span></td>
+                            <td>Apr 11, 2025 11:55</td>
+                            <td>Not assigned</td>
+                            <td>
+                                <a href="request-details.html?id=005" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#006</td>
+                            <td><a href="request-details.html?id=006">Finance</a></td>
+                            <td>Finance</td>
+                            <td>Low</td>
+                            <td><span class="status resolved">Resolved</span></td>
+                            <td>Apr 09, 2025 10:15</td>
+                            <td>Lilit Hakobyan</td>
+                            <td>
+                                <a href="request-details.html?id=006" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#007</td>
+                            <td><a href="request-details.html?id=007">Printer not working</a></td>
+                            <td>Administrative</td>
+                            <td>Medium</td>
+                            <td><span class="status progress">In Progress</span></td>
+                            <td>Apr 08, 2025 09:00</td>
+                            <td>Aram Petrosyan</td>
+                            <td>
+                                <a href="request-details.html?id=007" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>#008</td>
+                            <td><a href="request-details.html?id=008">HR</a></td>
+                            <td>HR</td>
+                            <td>High</td>
+                            <td><span class="status new">New</span></td>
+                            <td>Apr 11, 2025 12:15</td>
+                            <td>Not assigned</td>
+                            <td>
+                                <a href="request-details.html?id=008" class="actions">⊙</a>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Pagination -->
+
+            <div class="pagination">
+
+                <button class="selected">1</button>
+
+                <button>2</button>
+
+                <button>➜</button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="../js/requests.js"></script>
+
+    <!-- Lucide Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

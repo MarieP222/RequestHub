@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RequestHub - Request Details</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/req-details.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+
+                <div class="logo-text">
+                    <h2>RequestHub</h2>
+                    <p>Admin Portal</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <nav class="menu">
+
+                <a href="dashboard.html">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="request.html" class="active">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>All Requests</span>
+                </a>
+
+                <a href="users&staffreg.html">
+                    <i data-lucide="users"></i>
+                    <span>Users &amp; Staff</span>
+                </a>
+
+                <a href="priority.html">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="reports-statistics.html">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Reports &amp; Statistics</span>
+                </a>
+
+                <a href="newintreq.html">
+                    <i data-lucide="messages-square"></i>
+                    <span>Team Chat</span>
+                </a>
+
+            </nav>
+
+            <div class="bottom-menu">
+
+                <a href="profile.html">
+                    <i data-lucide="user-round"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="login.html">
+                    <i data-lucide="log-out"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <!-- HEADER -->
+
+            <header class="page-header">
+
+                <a href="request.html" class="back-link">
+                    <i data-lucide="arrow-left"></i>
+                    Back to All Requests
+                </a>
+
+                <div class="header-content">
+
+                    <div>
+                        <h1 id="requestTitle">Request Details</h1>
+                        <p class="header-subtitle">
+                            View and manage request information
+                        </p>
+                    </div>
+
+                    <span class="request-id" id="requestId">#001</span>
+
+                </div>
+
+                <div class="tags">
+
+                    <span class="tag academic" id="requestCategory">
+                        IT
+                    </span>
+
+                    <span class="tag high" id="requestPriority">
+                        High
+                    </span>
+
+                    <span class="tag progress" id="requestStatus">
+                        In Progress
+                    </span>
+
+                </div>
+
+            </header>
+
+
+            <!-- REQUEST INFORMATION -->
+
+            <section class="top-section">
+
+                <!-- DESCRIPTION -->
+
+                <div class="card description-card">
+
+                    <div class="card-heading">
+                        <div class="heading-icon">
+                            <i data-lucide="file-text"></i>
+                        </div>
+
+                        <h2>Request Description</h2>
+                    </div>
+
+                    <p id="requestDescription">
+                        Request description will appear here.
+                    </p>
+
+                </div>
+
+
+                <!-- ASSIGNED EMPLOYEE -->
+
+                
+<!-- ASSIGNED EMPLOYEE -->
+
+<div class="card employee-card">
+
+    <div class="card-heading">
+        <div class="heading-icon">
+            <i data-lucide="user-round"></i>
+        </div>
+        <h2>Assigned Worker</h2>
+    </div>
+
+    <div class="employee-info">
+
+        <div class="avatar" id="workerAvatar">?</div>
+
+        <div class="employee-details">
+            <h3 id="assignedWorker">Not assigned</h3>
+            <p id="workerDepartment">No worker assigned</p>
+        </div>
+
+    </div>
+
+    <div class="assign-form">
+
+        <label for="prioritySelect">Priority</label>
+        <select id="prioritySelect">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <label for="workerSelect">Assign Worker</label>
+        <select id="workerSelect">
+            <option value="">Select Worker</option>
+            <option value="Aram Petrosyan">Aram Petrosyan</option>
+            <option value="Lilit Hakobyan">Lilit Hakobyan</option>
+            <option value="Anna Harutyunyan">Anna Harutyunyan</option>
+            <option value="David Petrosyan">David Petrosyan</option>
+        </select>
+
+        <label for="deadlineInput">Deadline</label>
+        <input type="date" id="deadlineInput">
+
+        <button type="button" id="assignButton" class="assign-button">
+            <i data-lucide="check-circle"></i>
+            Accept & Assign
+        </button>
+
+    </div>
+
+    <div class="employee-buttons">
+
+        <button type="button" class="reassign" id="reassignButton">
+            <i data-lucide="user-round-pen"></i>
+            Reassign
+        </button>
+
+        <button type="button" class="override" id="overrideButton">
+            <i data-lucide="settings-2"></i>
+            Override
+        </button>
+
+    </div>
+
+    <p class="stage" id="requestStage">
+        Waiting for assignment
+    </p>
+
+    <p class="deadline-text" id="requestDeadline"></p>
+
+</div>
+
+
+            </section>
+
+
+            <!-- USER INFORMATION -->
+
+            <section class="card user-card">
+
+                <div class="card-heading">
+
+                    <div class="heading-icon">
+                        <i data-lucide="contact"></i>
+                    </div>
+
+                    <h2>User Information</h2>
+
+                </div>
+
+                <div class="user-info">
+
+                    <div class="info-item">
+                        <span>Name</span>
+                        <strong id="userName">-</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Email</span>
+                        <strong id="userEmail">-</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Submitted</span>
+                        <strong id="submittedDate">-</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACTIVITY HISTORY -->
+
+            <section class="card activity-card">
+
+                <div class="card-heading">
+
+                    <div class="heading-icon">
+                        <i data-lucide="history"></i>
+                    </div>
+
+                    <h2>Activity History</h2>
+
+                </div>
+
+                <div class="timeline" id="activityHistory">
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/request-details.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,377 @@
+
+/* ================================= */
+/* MAIN                              */
+/* ================================= */
+
+.main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 35px 25px;
+}
+
+
+/* HEADER */
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 25px;
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.header p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* ================================= */
+/* TABS                              */
+/* ================================= */
+
+.tabs {
+    max-width: 950px;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 15px;
+    border-bottom: 1px solid var(--line);
+}
+
+.tabs a {
+    width: 180px;
+    padding: 12px 15px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+    transition: 0.2s;
+}
+
+.tabs a:hover {
+    color: var(--burgundy);
+}
+
+.tabs a.active {
+    background: var(--burgundy);
+    color: white;
+}
+
+
+/* ================================= */
+/* CATEGORIES CONTAINER              */
+/* ================================= */
+
+.categories-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+
+/* ================================= */
+/* CATEGORY CARD                     */
+/* ================================= */
+
+.category-card {
+    min-height: 135px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--white);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card:hover {
+    border-color: var(--burgundy);
+    box-shadow: 0 3px 10px rgba(23, 41, 66, 0.07);
+    transform: translateY(-2px);
+}
+
+.category-icon {
+    font-size: 32px;
+    color: var(--burgundy);
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-icon svg {
+    width: 32px;
+    height: 32px;
+    stroke-width: 1.8;
+}
+
+.category-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    text-align: center;
+}
+
+
+/* ================================= */
+/* ADD CATEGORY BUTTON               */
+/* ================================= */
+
+.add-container {
+    max-width: 950px;
+    margin: 22px auto 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.add-button {
+    background: var(--burgundy);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.add-button svg {
+    width: 16px;
+    height: 16px;
+}
+
+.add-button:hover {
+    background: #571c31;
+}
+
+
+/* ================================= */
+/* MODAL                             */
+/* ================================= */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.modal {
+    width: 400px;
+    max-width: 90%;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* MODAL HEADER */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.modal-header h3 {
+    color: var(--text);
+    font-size: 18px;
+}
+
+.close-button {
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+
+/* MODAL BODY */
+
+.modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-body label {
+    font-size: 13px;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.modal-body input {
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+}
+
+.modal-body input:focus {
+    border-color: var(--burgundy);
+}
+
+
+/* MODAL FOOTER */
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancel-button,
+.save-button {
+    padding: 10px 17px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.cancel-button {
+    background: #eeeeee;
+    color: var(--text);
+}
+
+.save-button {
+    background: var(--burgundy);
+    color: white;
+}
+
+.save-button:hover {
+    background: #571c31;
+}
+
+
+/* ================================= */
+/* RESPONSIVE                        */
+/* ================================= */
+
+@media (max-width: 1100px) {
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .main {
+        padding: 20px 12px;
+    }
+
+    .header {
+        margin-bottom: 25px;
+    }
+
+    .tabs {
+        gap: 8px;
+        padding: 0;
+        margin-bottom: 22px;
+    }
+
+    .tabs a {
+        width: 50%;
+        font-size: 13px;
+    }
+
+    .categories-container {
+        padding: 18px 14px;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .category-card {
+        width: 100%;
+        min-height: 120px;
+    }
+
+    .add-button {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+}
+
+/* ================================= */
+/* DELETE CATEGORY BUTTON            */
+/* ================================= */
+
+.category-card {
+    position: relative;
+}
+
+.delete-category {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #FDECEC;
+    color: #D64545;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-category svg {
+    width: 16px;
+    height: 16px;
+}
+
+.delete-category:hover {
+    background: #D64545;
+    color: white;
+}

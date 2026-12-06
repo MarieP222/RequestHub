@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Details</title>
+
+    <style>
+        :root {
+            --navy: #172942;
+            --burgundy: #70263f;
+            --text: #192b43;
+            --muted: #7d8795;
+            --line: #dfe3e9;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--text);
+        }
+
+        .model-overlay {
+            min-height: 100vh;
+            width: 100%;
+            background: var(--navy);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .user-detail {
+            width: 470px;
+            max-width: 100%;
+            background: var(--white);
+            border-radius: 10px;
+            padding: 36px 40px 32px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .user-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .Avatar {
+            width: 52px;
+            height: 52px;
+            min-width: 52px;
+            border-radius: 50%;
+            background: var(--burgundy);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .user-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 6px;
+            min-width: 0;
+        }
+
+        .user-info h2 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .role {
+            display: inline-block;
+            padding: 4px 18px;
+            border: 1px solid var(--line);
+            border-radius: 5px;
+            background: #fafbfc;
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--line);
+            margin: 22px 0 24px;
+        }
+
+        .details {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            padding: 0 12px;
+            margin-bottom: 34px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            font-size: 12px;
+        }
+
+        .detail-row span {
+            color: var(--muted);
+            font-weight: 600;
+        }
+
+        .detail-row strong {
+            color: var(--text);
+            font-weight: 700;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .close-btn {
+            width: 100%;
+            height: 40px;
+            background: var(--burgundy);
+            color: var(--white);
+            border: none;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+            background: #5d1e34;
+        }
+
+        @media (max-width: 500px) {
+            .user-detail {
+                padding: 26px 20px;
+            }
+
+            .user-header {
+                flex-wrap: wrap;
+            }
+
+            .details {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="model-overlay">
+
+        <div class="user-detail">
+
+            <div class="user-header">
+
+                <div class="Avatar" id="customerAvatar">V</div>
+
+                <div class="user-info">
+                    <h2 id="customerName">Vahe Mnatsakanyan</h2>
+                    <span class="role">User</span>
+                </div>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="details">
+
+                <div class="detail-row">
+                    <span>ID:</span>
+                    <strong id="customerID">#001</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Organization:</span>
+                    <strong id="customerOrganization">Smart Systems LLC</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Contact Person:</span>
+                    <strong id="customerContact">Vahe Mnatsakanyan</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Phone Number:</span>
+                    <strong id="customerPhone">+37400000000</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Total Requests:</span>
+                    <strong id="customerRequests">10 requests</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Registration Date:</span>
+                    <strong id="customerDate">01.11.2025</strong>
+                </div>
+
+            </div>
+
+            <button class="close-btn" onclick="closeModal()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        // GET CUSTOMER DATA
+
+        const customer = JSON.parse(localStorage.getItem("selectedCustomer"));
+
+
+        // DISPLAY CUSTOMER INFORMATION
+
+        if (customer) {
+
+            document.getElementById("customerName").textContent = customer.contact;
+
+            document.getElementById("customerAvatar").textContent =
+                customer.contact.charAt(0).toUpperCase();
+
+            document.getElementById("customerID").textContent = customer.id;
+
+            document.getElementById("customerOrganization").textContent =
+                customer.organization;
+
+            document.getElementById("customerContact").textContent =
+                customer.contact;
+
+            document.getElementById("customerPhone").textContent =
+                customer.phone;
+
+            document.getElementById("customerRequests").textContent =
+                customer.requests;
+
+            document.getElementById("customerDate").textContent =
+                customer.date;
+
+        } else {
+
+            alert("Customer not found!");
+
+        }
+
+
+        // CLOSE PAGE
+
+        function closeModal() {
+
+            window.location.href = "users&staffreg2.html";
+
+        }
+
+    </script>
+
+</body>
+</html>

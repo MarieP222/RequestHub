@@ -1,0 +1,269 @@
+:root {
+    --navy: #172942;
+    --burgundy: #70263f;
+    --page: #f3f4f8;
+    --text: #192b43;
+    --muted: #7d8795;
+    --line: #dfe3e9;
+    --white: #ffffff;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--page);
+    color: var(--text);
+}
+
+/* CONTAINER */
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 228px;
+    min-width: 228px;
+    min-height: 100vh;
+    background: var(--navy);
+    color: white;
+    padding: 40px 17px 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 27px;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: white;
+    color: var(--burgundy);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo h2,
+.logo h3 {
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #b9c1ce;
+    margin-top: 3px;
+}
+
+/* SIDEBAR LINE */
+
+.line {
+    height: 1px;
+    width: 100%;
+    background: #8793a5;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   MAIN MENU
+========================= */
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+/* MENU ICONS */
+
+.menu a span {
+    width: auto;
+    min-width: 20px;
+    font-size: 17px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* ACTIVE MENU */
+
+.menu a.active {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* MENU HOVER */
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.menu a.active:hover {
+    background: var(--burgundy);
+}
+
+/* =========================
+   BOTTOM MENU
+========================= */
+
+.bottom-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: auto;
+}
+
+/* PROFILE AND LOGOUT LINKS */
+
+.bottom-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+/* PROFILE AND LOGOUT ICONS */
+
+.bottom-menu a span {
+    width: 20px;
+    min-width: 20px;
+    font-size: 17px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* ACTIVE PROFILE */
+
+.bottom-menu a.active {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* BOTTOM MENU HOVER */
+
+.bottom-menu a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.bottom-menu a.active:hover {
+    background: var(--burgundy);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 750px) {
+
+    .sidebar {
+        width: 190px;
+        min-width: 190px;
+        padding: 25px 12px 18px;
+    }
+
+    .menu a,
+    .bottom-menu a {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 560px) {
+
+    .container {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+        padding: 14px;
+    }
+
+    .logo {
+        margin-bottom: 14px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .menu {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .menu a {
+        flex-shrink: 0;
+    }
+
+    .bottom-menu {
+        flex-direction: row;
+        margin-top: 10px;
+        gap: 5px;
+    }
+
+    .bottom-menu a {
+        flex-shrink: 0;
+    }
+
+}
